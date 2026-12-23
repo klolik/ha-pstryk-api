@@ -46,6 +46,7 @@ class PstrykPricingDataUpdateCoordinator(DataUpdateCoordinator):
         today_local = now.replace(hour=0, minute=0, second=0).astimezone(dateutil.tz.tzlocal())
         tomorrow_local = today_local + timedelta(days=1)
 
+        #TODO# Calculate live to avoid caching issues
         data["_today"] = {}
         data["_tomorrow"] = {}
 
